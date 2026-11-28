@@ -11,6 +11,7 @@ hilo: "e2444"
 responde_a: "e2587"
 origen_email: "fuentes/emails/justiciaparamargarita.ar/2021-11/recusacion-o-lo-que-sea.e2589.eml"
 sha256: "9931368721f4c2c0259d38983826cefc71b1214878e5530047fd4802b62a4353"
+comentario: "Registro diario de envíos a la UIT Oeste desde el 04/10/2021 sin respuesta; se dejó este, el último (las versiones del 19 y 20/10 se eliminaron)."
 ---
 
 04/10/21 - Alguna respuesta de la UIT Oeste: NO
